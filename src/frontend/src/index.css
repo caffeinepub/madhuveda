@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.25rem;
+
+    /* Nectar & Bloom Brand Tokens */
+    /* Gold: #C49A3C → oklch(0.68 0.115 75) */
+    /* Dark gold: #A97F2E → oklch(0.58 0.115 73) */
+    /* Olive dark: #2F3226 → oklch(0.22 0.025 130) */
+    /* Text: #1A1A1A → oklch(0.14 0 0) */
+    /* Muted: #6B6B6B → oklch(0.48 0 0) */
+    /* Divider: #D9D3C7 → oklch(0.87 0.01 80) */
+
+    --background: 1 0 0;
+    --foreground: 0.14 0 0;
+    --card: 1 0 0;
+    --card-foreground: 0.14 0 0;
+    --popover: 1 0 0;
+    --popover-foreground: 0.14 0 0;
+    --primary: 0.68 0.115 75;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.96 0.01 80;
+    --secondary-foreground: 0.22 0.025 130;
+    --muted: 0.96 0.005 80;
+    --muted-foreground: 0.48 0 0;
+    --accent: 0.68 0.115 75;
+    --accent-foreground: 1 0 0;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.87 0.01 80;
+    --input: 0.87 0.01 80;
+    --ring: 0.68 0.115 75;
+    --chart-1: 0.68 0.115 75;
+    --chart-2: 0.58 0.115 73;
+    --chart-3: 0.22 0.025 130;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.985 0 0;
+    --sidebar-foreground: 0.145 0 0;
+    --sidebar-primary: 0.68 0.115 75;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.97 0 0;
+    --sidebar-accent-foreground: 0.205 0 0;
+    --sidebar-border: 0.87 0.01 80;
+    --sidebar-ring: 0.68 0.115 75;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "DM Sans", sans-serif;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    font-family: "Playfair Display", serif;
+  }
+}
